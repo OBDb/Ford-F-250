@@ -4,29 +4,5 @@ test_cases:
     F250_CYL_HEAD_T_7E0_2: 6
   response: 7E80462F4052E
 - expected_values:
-    F250_CYL_HEAD_T_7E0_2: 8
-  response: 7E80462F40530
-- expected_values:
-    F250_CYL_HEAD_T_7E0_2: 10
-  response: 7E80462F40532
-- expected_values:
-    F250_CYL_HEAD_T_7E0_2: 11
-  response: 7E80462F40533
-- expected_values:
-    F250_CYL_HEAD_T_7E0_2: 12
-  response: 7E80462F40534
-- expected_values:
-    F250_CYL_HEAD_T_7E0_2: 14
-  response: 7E80462F40536
-- expected_values:
-    F250_CYL_HEAD_T_7E0_2: 15
-  response: 7E80462F40537
-- expected_values:
-    F250_CYL_HEAD_T_7E0_2: 16
-  response: 7E80462F40538
-- expected_values:
-    F250_CYL_HEAD_T_7E0_2: 17
-  response: 7E80462F40539
-- expected_values:
-    F250_CYL_HEAD_T_7E0_2: 18
-  response: 7E80462F4053A
+    F250_CYL_HEAD_T_7E0_2: 80
+  response: 7E80462F40578

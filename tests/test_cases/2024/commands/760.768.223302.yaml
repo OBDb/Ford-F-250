@@ -4,17 +4,8 @@ test_cases:
     F250_BCM_STEER_ANG_ACT: -91.1
   response: 768056233021AE9
 - expected_values:
-    F250_BCM_STEER_ANG_ACT: -51.7
-  response: 768056233021C73
+    F250_BCM_STEER_ANG_ACT: -9.4
+  response: 768056233021E1A
 - expected_values:
-    F250_BCM_STEER_ANG_ACT: -51.4
-  response: 768056233021C76
-- expected_values:
-    F250_BCM_STEER_ANG_ACT: -51.2
-  response: 768056233021C78
-- expected_values:
-    F250_BCM_STEER_ANG_ACT: -50.9
-  response: 768056233021C7B
-- expected_values:
-    F250_BCM_STEER_ANG_ACT: -49.6
-  response: 768056233021C88
+    F250_BCM_STEER_ANG_ACT: 493.1
+  response: 7680562330231BB

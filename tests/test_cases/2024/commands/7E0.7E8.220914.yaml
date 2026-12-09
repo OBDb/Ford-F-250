@@ -7,8 +7,26 @@ test_cases:
     F250_APP1_V: 0.80078
   response: '7E8056209140334'
 - expected_values:
+    F250_APP1_V: 0.80566
+  response: '7E8056209140339'
+- expected_values:
+    F250_APP1_V: 0.94727
+  response: 7E80562091403CA
+- expected_values:
+    F250_APP1_V: 0.95703
+  response: 7E80562091403D4
+- expected_values:
     F250_APP1_V: 0.9668
   response: 7E80562091403DE
 - expected_values:
     F250_APP1_V: 0.97168
   response: 7E80562091403E3
+- expected_values:
+    F250_APP1_V: 1.11328
+  response: '7E8056209140474'
+- expected_values:
+    F250_APP1_V: 1.12793
+  response: '7E8056209140483'
+- expected_values:
+    F250_APP1_V: 1.26953
+  response: '7E8056209140514'

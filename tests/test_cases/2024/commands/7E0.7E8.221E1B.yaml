@@ -3,3 +3,27 @@ test_cases:
 - expected_values:
     F250_ACT_OUTPUT_SHFT_SPD: 0
   response: 7E805621E1B0000
+- expected_values:
+    F250_ACT_OUTPUT_SHFT_SPD: 50.5
+  response: 7E805621E1B00CA
+- expected_values:
+    F250_ACT_OUTPUT_SHFT_SPD: 447
+  response: 7E805621E1B06FC
+- expected_values:
+    F250_ACT_OUTPUT_SHFT_SPD: 1025.5
+  response: 7E805621E1B1006
+- expected_values:
+    F250_ACT_OUTPUT_SHFT_SPD: 1122
+  response: 7E805621E1B1188
+- expected_values:
+    F250_ACT_OUTPUT_SHFT_SPD: 1202.5
+  response: 7E805621E1B12CA
+- expected_values:
+    F250_ACT_OUTPUT_SHFT_SPD: 1257.5
+  response: 7E805621E1B13A6
+- expected_values:
+    F250_ACT_OUTPUT_SHFT_SPD: 1570
+  response: 7E805621E1B1888
+- expected_values:
+    F250_ACT_OUTPUT_SHFT_SPD: 1614
+  response: 7E805621E1B1938

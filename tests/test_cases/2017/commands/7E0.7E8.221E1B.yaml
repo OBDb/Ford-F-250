@@ -7,5 +7,5 @@ test_cases:
     F250_ACT_OUTPUT_SHFT_SPD: 767.5
   response: 7E805621E1B0BFE
 - expected_values:
-    F250_ACT_OUTPUT_SHFT_SPD: 2962.25
-  response: 7E805621E1B2E49
+    F250_ACT_OUTPUT_SHFT_SPD: 3242.75
+  response: 7E805621E1B32AB

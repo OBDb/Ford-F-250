@@ -3,3 +3,27 @@ test_cases:
 - expected_values:
     F250_VSS_760: 0
   response: 7680462F40D00
+- expected_values:
+    F250_VSS_760: 1
+  response: 7680462F40D01
+- expected_values:
+    F250_VSS_760: 8
+  response: 7680462F40D08
+- expected_values:
+    F250_VSS_760: 51
+  response: 7680462F40D33
+- expected_values:
+    F250_VSS_760: 52
+  response: 7680462F40D34
+- expected_values:
+    F250_VSS_760: 53
+  response: 7680462F40D35
+- expected_values:
+    F250_VSS_760: 62
+  response: 7680462F40D3E
+- expected_values:
+    F250_VSS_760: 75
+  response: 7680462F40D4B
+- expected_values:
+    F250_VSS_760: 76
+  response: 7680462F40D4C

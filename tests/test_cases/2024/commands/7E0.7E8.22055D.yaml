@@ -4,29 +4,11 @@ test_cases:
     F250_EGR_COOLER_OUTLET_T: 1.4664
   response: 7E80562055D002F
 - expected_values:
-    F250_EGR_COOLER_OUTLET_T: 1.7472
-  response: 7E80562055D0038
+    F250_EGR_COOLER_OUTLET_T: 80.34
+  response: 7E80562055D0A0F
 - expected_values:
-    F250_EGR_COOLER_OUTLET_T: 2.5584
-  response: 7E80562055D0052
+    F250_EGR_COOLER_OUTLET_T: 113.1624
+  response: 7E80562055D0E2B
 - expected_values:
-    F250_EGR_COOLER_OUTLET_T: 3.4632
-  response: 7E80562055D006F
-- expected_values:
-    F250_EGR_COOLER_OUTLET_T: 4.7424
-  response: 7E80562055D0098
-- expected_values:
-    F250_EGR_COOLER_OUTLET_T: 5.2416
-  response: 7E80562055D00A8
-- expected_values:
-    F250_EGR_COOLER_OUTLET_T: 6.24
-  response: 7E80562055D00C8
-- expected_values:
-    F250_EGR_COOLER_OUTLET_T: 7.2384
-  response: 7E80562055D00E8
-- expected_values:
-    F250_EGR_COOLER_OUTLET_T: 37.4088
-  response: 7E80562055D04AF
-- expected_values:
-    F250_EGR_COOLER_OUTLET_T: 54.0696
-  response: 7E80562055D06C5
+    F250_EGR_COOLER_OUTLET_T: 119.7768
+  response: 7E80562055D0EFF
