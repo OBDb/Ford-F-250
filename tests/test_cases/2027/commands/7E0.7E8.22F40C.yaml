@@ -1,14 +1,11 @@
 command_id: 7E0.7E8.22F40C
 test_cases:
 - expected_values:
-    F250_RPM: 520
-  response: 7E80562F40C0820
+    F250_RPM: 0
+  response: 7E80562F40C0000
 - expected_values:
-    F250_RPM: 1278.75
-  response: 7E80562F40C13FB
-- expected_values:
-    F250_RPM: 1408
-  response: 7E80562F40C1600
+    F250_RPM: 895.75
+  response: 7E80562F40C0DFF
 - expected_values:
     F250_RPM: 3214
   response: 7E80562F40C3238
