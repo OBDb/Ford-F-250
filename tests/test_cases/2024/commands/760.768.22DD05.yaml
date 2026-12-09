@@ -13,5 +13,8 @@ test_cases:
     F250_OUTDOOR_T_BCM: 11
   response: 7680462DD0533
 - expected_values:
+    F250_OUTDOOR_T_BCM: 12
+  response: 7680462DD0534
+- expected_values:
     F250_OUTDOOR_T_BCM: 13
   response: 7680462DD0535

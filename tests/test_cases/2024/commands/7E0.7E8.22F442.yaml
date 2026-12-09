@@ -1,26 +1,14 @@
 command_id: 7E0.7E8.22F442
 test_cases:
 - expected_values:
-    F250_BAT_V_7E0: 14.56
-  response: 7E80562F44238E0
+    F250_BAT_V_7E0: 14.26
+  response: 7E80562F44237B4
+- expected_values:
+    F250_BAT_V_7E0: 14.34
+  response: 7E80562F4423804
 - expected_values:
     F250_BAT_V_7E0: 14.58
   response: 7E80562F44238F4
 - expected_values:
     F250_BAT_V_7E0: 14.6
   response: 7E80562F4423908
-- expected_values:
-    F250_BAT_V_7E0: 14.64
-  response: 7E80562F4423930
-- expected_values:
-    F250_BAT_V_7E0: 14.66
-  response: 7E80562F4423944
-- expected_values:
-    F250_BAT_V_7E0: 14.68
-  response: 7E80562F4423958
-- expected_values:
-    F250_BAT_V_7E0: 14.7
-  response: 7E80562F442396C
-- expected_values:
-    F250_BAT_V_7E0: 14.78
-  response: 7E80562F44239BC
