@@ -1,0 +1,17 @@
+command_id: 760.768.22DD05
+test_cases:
+- expected_values:
+    F250_OUTDOOR_T_BCM: -4
+  response: 7680462DD0524
+- expected_values:
+    F250_OUTDOOR_T_BCM: -3
+  response: 7680462DD0525
+- expected_values:
+    F250_OUTDOOR_T_BCM: -2
+  response: 7680462DD0526
+- expected_values:
+    F250_OUTDOOR_T_BCM: -1
+  response: 7680462DD0527
+- expected_values:
+    F250_OUTDOOR_T_BCM: 0
+  response: 7680462DD0528
