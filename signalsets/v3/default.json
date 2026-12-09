@@ -76,7 +76,7 @@
   ]},
 { "hdr": "726", "rax": "72E", "cmd": {"22": "4028"}, "freq": 5, "dbgfilter": { "to": 2019 },
   "signals": [
-    {"id": "F250_12V_SOC", "path": "Battery", "fmt": { "len": 8, "max": 100, "unit": "percent" }, "name": "12V battery state of charge"}
+    {"id": "F250_12V_SOC", "path": "Battery", "fmt": { "len": 8, "max": 100, "unit": "percent" }, "name": "12V battery state of charge", "suggestedMetric": "starterBatteryStateOfCharge"}
   ]},
 { "hdr": "726", "rax": "72E", "cmd": {"22": "4029"}, "freq": 5, "dbgfilter": { "to": 2010, "years": [2012, 2013, 2014, 2015, 2016, 2018], "from": 2023 },
   "signals": [
