@@ -4,5 +4,5 @@ test_cases:
     F250_CYL_HEAD_T_7E0_2: 6
   response: 7E80462F4052E
 - expected_values:
-    F250_CYL_HEAD_T_7E0_2: 80
-  response: 7E80462F40578
+    F250_CYL_HEAD_T_7E0_2: 87
+  response: 7E80462F4057F

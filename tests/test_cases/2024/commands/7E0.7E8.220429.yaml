@@ -7,5 +7,5 @@ test_cases:
     F250_FUEL_T_7E0: 4.0625
   response: '7E8056204290104'
 - expected_values:
-    F250_FUEL_T_7E0: 28.76562
-  response: '7E8056204290731'
+    F250_FUEL_T_7E0: 39.5625
+  response: 7E80562042909E4
