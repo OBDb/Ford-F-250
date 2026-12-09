@@ -3,3 +3,18 @@ test_cases:
 - expected_values:
     F250_YAW_RATE_SIG: 0
   response: 76805622B0B0000
+- expected_values:
+    F250_YAW_RATE_SIG: 1.8
+  response: 76805622B0B0009
+- expected_values:
+    F250_YAW_RATE_SIG: 3.2
+  response: 76805622B0B0010
+- expected_values:
+    F250_YAW_RATE_SIG: 14.6
+  response: 76805622B0B0049
+- expected_values:
+    F250_YAW_RATE_SIG: -5.8
+  response: 76805622B0BFFE3
+- expected_values:
+    F250_YAW_RATE_SIG: -2
+  response: 76805622B0BFFF6

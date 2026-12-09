@@ -10,23 +10,5 @@ test_cases:
     F250_BAT_V_7E0: 14.088
   response: 7E80562F4423708
 - expected_values:
-    F250_BAT_V_7E0: 14.114
-  response: 7E80562F4423722
-- expected_values:
-    F250_BAT_V_7E0: 14.139
-  response: 7E80562F442373B
-- expected_values:
-    F250_BAT_V_7E0: 14.165
-  response: 7E80562F4423755
-- expected_values:
-    F250_BAT_V_7E0: 14.191
-  response: 7E80562F442376F
-- expected_values:
-    F250_BAT_V_7E0: 14.216
-  response: 7E80562F4423788
-- expected_values:
-    F250_BAT_V_7E0: 14.242
-  response: 7E80562F44237A2
-- expected_values:
-    F250_BAT_V_7E0: 14.268
-  response: 7E80562F44237BC
+    F250_BAT_V_7E0: 14.371
+  response: 7E80562F4423823

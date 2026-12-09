@@ -3,3 +3,15 @@ test_cases:
 - expected_values:
     F250_EXT_TEMP: 40
   response: 7E80462DD0550
+- expected_values:
+    F250_EXT_TEMP: 49
+  response: 7E80462DD0559
+- expected_values:
+    F250_EXT_TEMP: 50
+  response: 7E80462DD055A
+- expected_values:
+    F250_EXT_TEMP: 51
+  response: 7E80462DD055B
+- expected_values:
+    F250_EXT_TEMP: 53
+  response: 7E80462DD055D
