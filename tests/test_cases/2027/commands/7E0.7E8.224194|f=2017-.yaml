@@ -10,5 +10,5 @@ test_cases:
     F250_DTE: 486.3
   response: 7E80562419412FF
 - expected_values:
-    F250_DTE: 641.4
-  response: 7E805624194190E
+    F250_DTE: 677.3
+  response: 7E8056241941A75
