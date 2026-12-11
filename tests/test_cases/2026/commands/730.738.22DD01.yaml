@@ -1,0 +1,8 @@
+command_id: 730.738.22DD01
+test_cases:
+- expected_values:
+    F250_ODO_PSCM: 8284
+  response: 7380662DD0100205C
+- expected_values:
+    F250_ODO_PSCM: 8312
+  response: 7380662DD01002078

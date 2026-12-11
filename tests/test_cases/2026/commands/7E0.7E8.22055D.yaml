@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.22055D
+test_cases:
+- expected_values:
+    F250_EGR_COOLER_OUTLET_T: 56.472
+  response: 7E80562055D0712
+- expected_values:
+    F250_EGR_COOLER_OUTLET_T: 127.5456
+  response: 7E80562055D0FF8
+- expected_values:
+    F250_EGR_COOLER_OUTLET_T: 151.8192
+  response: 7E80562055D1302
+- expected_values:
+    F250_EGR_COOLER_OUTLET_T: 213.6264
+  response: 7E80562055D1ABF
