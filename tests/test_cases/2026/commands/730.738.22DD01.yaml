@@ -4,5 +4,8 @@ test_cases:
     F250_ODO_PSCM: 8284
   response: 7380662DD0100205C
 - expected_values:
-    F250_ODO_PSCM: 8312
-  response: 7380662DD01002078
+    F250_ODO_PSCM: 14223
+  response: 7380662DD0100378F
+- expected_values:
+    F250_ODO_PSCM: 14239
+  response: 7380662DD0100379F
