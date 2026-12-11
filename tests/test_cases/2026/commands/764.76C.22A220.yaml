@@ -1,0 +1,11 @@
+command_id: 764.76C.22A220
+test_cases:
+- expected_values:
+    F250_FSM_AUTOMATIC: 0.8
+  response: 76C0562A2200008
+- expected_values:
+    F250_FSM_AUTOMATIC: 0.9
+  response: 76C0562A2200009
+- expected_values:
+    F250_FSM_AUTOMATIC: 1
+  response: 76C0562A220000A
