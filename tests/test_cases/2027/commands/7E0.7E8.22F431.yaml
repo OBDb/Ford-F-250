@@ -7,5 +7,5 @@ test_cases:
     F250_DIST_DTC_CLR: 3624
   response: 7E80562F4310E28
 - expected_values:
-    F250_DIST_DTC_CLR: 3783
-  response: 7E80562F4310EC7
+    F250_DIST_DTC_CLR: 3789
+  response: 7E80562F4310ECD
