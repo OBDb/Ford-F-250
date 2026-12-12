@@ -4,11 +4,11 @@ test_cases:
     F250_ECT: 37.17188
   response: 7E80562038F094B
 - expected_values:
-    F250_ECT: 84.03125
-  response: 7E80562038F1502
+    F250_ECT: 80.03125
+  response: 7E80562038F1402
 - expected_values:
-    F250_ECT: 87.98438
-  response: 7E80562038F15FF
+    F250_ECT: 83.98438
+  response: 7E80562038F14FF
 - expected_values:
     F250_ECT: 88.04688
   response: 7E80562038F1603
