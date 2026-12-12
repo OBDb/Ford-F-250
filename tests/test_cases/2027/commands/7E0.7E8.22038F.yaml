@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.22038F
 test_cases:
 - expected_values:
-    F250_ECT: 42.64062
-  response: 7E80562038F0AA9
+    F250_ECT: 37.17188
+  response: 7E80562038F094B
 - expected_values:
     F250_ECT: 84.03125
   response: 7E80562038F1502
