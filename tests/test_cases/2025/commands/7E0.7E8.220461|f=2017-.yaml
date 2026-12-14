@@ -3,3 +3,8 @@ test_cases:
 - expected_values:
     F250_CHG_AIR_T_2: null
   response: '7E8056204610000'
+- expected_values:
+    F250_CHG_AIR_T_2: null
+  response: |-
+    7E8056204610000
+    7E8056204610000
