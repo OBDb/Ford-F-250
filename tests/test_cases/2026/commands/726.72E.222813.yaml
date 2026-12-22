@@ -10,8 +10,8 @@ test_cases:
     F250_TP_FL: 51.2
   response: '72E056228130400'
 - expected_values:
-    F250_TP_FL: 64.05
-  response: '72E056228130501'
+    F250_TP_FL: 64
+  response: '72E056228130500'
 - expected_values:
     F250_TP_FL: null
   response: 72E056228130BB8
